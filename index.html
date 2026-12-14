@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kopi Senja — Coffee &amp; Roastery Jakarta | Single Origin Indonesia</title>
+  <meta name="description" content="Kopi Senja adalah coffee shop dan roastery di Jakarta. Nikmati kopi single origin Indonesia, manual brew, dan pastry segar di ruang yang hangat dan tenang." />
+  <meta name="keywords" content="coffee shop jakarta, kopi senja, roastery, single origin, manual brew, cafe senopati" />
+  <meta name="author" content="Kopi Senja" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#3b2a20" />
+  <link rel="canonical" href="https://kopisenja.id/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kopi Senja" />
+  <meta property="og:title" content="Kopi Senja — Coffee &amp; Roastery Jakarta" />
+  <meta property="og:description" content="Secangkir kehangatan yang diseduh dengan hati. Kopi single origin Indonesia, disangrai sendiri di Jakarta Selatan." />
+  <meta property="og:image" content="assets/img/hero.jpg" />
+  <meta property="og:url" content="https://kopisenja.id/" />
+  <meta property="og:locale" content="id_ID" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kopi Senja — Coffee &amp; Roastery Jakarta" />
+  <meta name="twitter:description" content="Kopi single origin Indonesia, disangrai sendiri di Jakarta Selatan." />
+  <meta name="twitter:image" content="assets/img/hero.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233b2a20'/%3E%3Cpath d='M9 12h11a4 4 0 0 1 0 8h-1' fill='none' stroke='%23e6c9a8' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M9 12v7a4 4 0 0 0 4 4h3a4 4 0 0 0 4-4v-7z' fill='none' stroke='%23e6c9a8' stroke-width='2'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" as="image" href="assets/img/hero.jpg" fetchpriority="high" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "Kopi Senja",
+    "description": "Coffee shop dan roastery dengan kopi single origin Indonesia di Jakarta Selatan.",
+    "url": "https://kopisenja.id/",
+    "image": "https://kopisenja.id/assets/img/hero.jpg",
+    "telephone": "+62-812-3456-7890",
+    "email": "halo@kopisenja.id",
+    "priceRange": "Rp 25.000 – Rp 60.000",
+    "servesCuisine": ["Coffee", "Bakery"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Senopati No. 24, Kebayoran Baru",
+      "addressLocality": "Jakarta Selatan",
+      "addressRegion": "DKI Jakarta",
+      "postalCode": "12190",
+      "addressCountry": "ID"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": -6.2351, "longitude": 106.8098 },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "07:00", "closes": "22:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "08:00", "closes": "23:00" }
+    ],
+    "sameAs": ["https://instagram.com/kopisenja", "https://tiktok.com/@kopisenja"]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="navbar" id="navbar">
+    <nav class="navbar__inner" aria-label="Navigasi utama">
+      <span class="navbar__glass" id="navGlass" aria-hidden="true"></span>
+      <a href="#home" class="brand" aria-label="Kopi Senja, kembali ke atas">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M7 11h15v8a6 6 0 0 1-6 6h-3a6 6 0 0 1-6-6z" />
+            <path d="M22 13h2.5a3.5 3.5 0 0 1 0 7H22" />
+            <path d="M11 7c0-1.5 1.5-1.5 1.5-3M16 7c0-1.5 1.5-1.5 1.5-3" />
+          </svg>
+        </span>
+        <span class="brand__text">Kopi Senja<span class="brand__sub">Coffee &amp; Roastery</span></span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">Tentang</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#values" class="nav-link">Craft</a></li>
+        <li><a href="#gallery" class="nav-link">Galeri</a></li>
+        <li><a href="#testimonials" class="nav-link">Cerita</a></li>
+        <li><a href="#visit" class="nav-link nav-link--cta">Kunjungi Kami</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ 1. HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="hero__media">
+        <img src="assets/img/hero.jpg" alt="Interior coffee shop Kopi Senja dengan meja kayu cokelat dan cahaya pagi yang hangat" fetchpriority="high" width="1392" height="752" />
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container hero__content">
+        <p class="eyebrow eyebrow--light reveal">Coffee &amp; Roastery &mdash; Jakarta</p>
+        <h1 class="hero__title reveal" id="heroTitle">
+          Secangkir kehangatan,<br />
+          <em>diseduh dengan hati.</em>
+        </h1>
+        <p class="hero__lead reveal">
+          Kopi single origin dari petani Indonesia, disangrai sendiri setiap minggu dan
+          disajikan di ruang yang tenang untuk kamu berhenti sejenak.
+        </p>
+        <div class="hero__actions reveal">
+          <a href="#menu" class="btn btn--primary">Jelajahi Menu</a>
+          <a href="#visit" class="btn btn--ghost">Reservasi Meja</a>
+        </div>
+
+        <dl class="hero__stats reveal">
+          <div><dt>Sejak</dt><dd>2016</dd></div>
+          <div><dt>Single origin</dt><dd>12</dd></div>
+          <div><dt>Penilaian tamu</dt><dd>4.9<small>/5</small></dd></div>
+        </dl>
+      </div>
+
+      <a href="#about" class="hero__scroll" aria-label="Gulir ke bagian tentang">
+        <span>Gulir</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============ 2. ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <img src="assets/img/about-pour.jpg" alt="Barista menuang latte art ke cangkir keramik di atas meja kayu" loading="lazy" width="1200" height="880" />
+          <div class="about__badge">
+            <span class="about__badge-number">8+</span>
+            <span class="about__badge-label">Tahun menyeduh<br />untuk Jakarta</span>
+          </div>
+        </div>
+
+        <div class="about__body">
+          <p class="eyebrow reveal">Tentang Kami</p>
+          <h2 class="section__title reveal" id="aboutTitle">
+            Kopi yang jujur, ruang yang <em>tenang</em>.
+          </h2>
+          <p class="reveal">
+            Kopi Senja dimulai dari satu mesin espresso kecil dan keyakinan sederhana:
+            kopi Indonesia pantas dinikmati dengan cara terbaik. Hari ini kami bekerja
+            langsung dengan petani di Gayo, Toraja, dan Kintamani.
+          </p>
+          <p class="reveal">
+            Setiap batch disangrai di tempat, dicicip setiap pagi, lalu diseduh oleh
+            barista yang tahu nama pelanggan tetapnya. Tidak ada yang terburu-buru di sini.
+          </p>
+
+          <ul class="about__list reveal">
+            <li><strong>Biji pilihan.</strong> Hanya arabika lokal dengan skor 84 ke atas.</li>
+            <li><strong>Roastery sendiri.</strong> Sangrai kecil setiap Selasa dan Jumat.</li>
+            <li><strong>Ramah lingkungan.</strong> Kemasan daur ulang dan ampas kopi untuk kompos.</li>
+          </ul>
+
+          <a href="#gallery" class="link-arrow reveal">Lihat suasana kedai <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. SIGNATURE MENU ============ -->
+    <section class="section menu" id="menu" aria-labelledby="menuTitle">
+      <div class="container">
+        <header class="section__head">
+          <div>
+            <p class="eyebrow reveal">Signature Menu</p>
+            <h2 class="section__title reveal" id="menuTitle">Yang paling sering <em>dipesan</em>.</h2>
+          </div>
+          <p class="section__desc reveal">
+            Menu inti kami sederhana dan konsisten. Biji diganti setiap musim,
+            resepnya tidak.
+          </p>
+        </header>
+
+        <div class="menu-grid">
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="assets/img/menu-espresso.jpg" alt="Espresso dalam cangkir keramik dengan crema keemasan" loading="lazy" width="1000" height="1000" />
+              <span class="card__tag">Signature</span>
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__title">Senja Espresso</h3>
+                <span class="card__price">Rp 25.000</span>
+              </div>
+              <p class="card__desc">Double shot pekat dengan crema keemasan. Notes cokelat hitam dan jeruk.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="assets/img/menu-flat-white.jpg" alt="Flat white dengan latte art di cangkir stoneware krem" loading="lazy" width="1000" height="1000" />
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__title">Flat White</h3>
+                <span class="card__price">Rp 35.000</span>
+              </div>
+              <p class="card__desc">Microfoam lembut di atas double shot. Seimbang, tidak terlalu manis.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="assets/img/menu-cold-brew.jpg" alt="Cold brew kopi dalam gelas tinggi dengan es batu" loading="lazy" width="1000" height="1000" />
+              <span class="card__tag card__tag--dark">Best Seller</span>
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__title">Cold Brew 18 Jam</h3>
+                <span class="card__price">Rp 38.000</span>
+              </div>
+              <p class="card__desc">Diekstrak dingin selama 18 jam. Bersih, ringan, dengan sisa manis karamel.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="assets/img/menu-caramel.jpg" alt="Caramel macchiato berlapis susu dan espresso dalam gelas kaca" loading="lazy" width="1000" height="1000" />
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__title">Caramel Macchiato</h3>
+                <span class="card__price">Rp 42.000</span>
+              </div>
+              <p class="card__desc">Susu segar, espresso, dan saus karamel buatan sendiri.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="assets/img/menu-croissant.jpg" alt="Croissant mentega keemasan di piring keramik" loading="lazy" width="1000" height="1000" />
+              <span class="card__tag card__tag--cream">Bakery</span>
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__title">Butter Croissant</h3>
+                <span class="card__price">Rp 28.000</span>
+              </div>
+              <p class="card__desc">Dipanggang setiap pagi. Renyah di luar, lembut berlapis di dalam.</p>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <img src="assets/img/menu-banana-bread.jpg" alt="Banana bread dengan walnut di piring keramik krem" loading="lazy" width="1000" height="1000" />
+            </div>
+            <div class="card__body">
+              <div class="card__row">
+                <h3 class="card__title">Banana Bread</h3>
+                <span class="card__price">Rp 30.000</span>
+              </div>
+              <p class="card__desc">Pisang matang, walnut sangrai, dan sedikit kayu manis.</p>
+            </div>
+          </article>
+        </div>
+
+        <p class="menu__note reveal">
+          Menu lengkap tersedia di kedai &mdash; termasuk manual brew dan biji untuk dibawa pulang.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 4. VALUES ============ -->
+    <section class="section values" id="values" aria-labelledby="valuesTitle">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <p class="eyebrow reveal">Cara Kami Bekerja</p>
+          <h2 class="section__title reveal" id="valuesTitle">Tiga hal yang <em>tidak kami tawar</em>.</h2>
+        </header>
+
+        <div class="values-grid">
+          <article class="value reveal">
+            <span class="value__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                <path d="M12 21c4-3 7-6.5 7-10a7 7 0 1 0-14 0c0 3.5 3 7 7 10z" />
+                <circle cx="12" cy="11" r="2.5" />
+              </svg>
+            </span>
+            <h3 class="value__title">Single Origin</h3>
+            <p>Setiap biji bisa dilacak sampai nama petani dan ketinggian kebunnya. Tidak ada campuran yang menyembunyikan asal.</p>
+          </article>
+
+          <article class="value reveal">
+            <span class="value__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                <path d="M12 3v3M12 18v3M4.5 12h3M16.5 12h3M6.7 6.7l2.1 2.1M15.2 15.2l2.1 2.1M17.3 6.7l-2.1 2.1M8.8 15.2l-2.1 2.1" />
+                <circle cx="12" cy="12" r="3.2" />
+              </svg>
+            </span>
+            <h3 class="value__title">Roasted In-House</h3>
+            <p>Roastery kecil kami ada di belakang bar. Biji disangrai setiap Selasa dan Jumat, tidak lebih dari 7 hari sebelum diseduh.</p>
+          </article>
+
+          <article class="value reveal">
+            <span class="value__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+                <path d="M6 8h12l-1 12H7z" />
+                <path d="M9 8V6a3 3 0 0 1 6 0v2" />
+              </svg>
+            </span>
+            <h3 class="value__title">Slow Bar</h3>
+            <p>Pilih metode seduh, dan barista kami akan menjelaskannya sambil menuang. Sepuluh menit yang layak ditunggu.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. GALLERY ============ -->
+    <section class="section gallery" id="gallery" aria-labelledby="galleryTitle">
+      <div class="container">
+        <header class="section__head">
+          <div>
+            <p class="eyebrow reveal">Galeri</p>
+            <h2 class="section__title reveal" id="galleryTitle">Suasana <em>kedai kami</em>.</h2>
+          </div>
+          <p class="section__desc reveal">
+            Cahaya pagi, uap dari V60, dan sudut favorit pelanggan. Klik untuk memperbesar.
+          </p>
+        </header>
+
+        <div class="masonry" id="galleryGrid">
+          <button class="masonry__item reveal" type="button" data-full="assets/img/gallery-pour-over.jpg" data-caption="Manual brew V60 di slow bar">
+            <img src="assets/img/gallery-pour-over.jpg" alt="Barista menyeduh kopi dengan V60 di slow bar" loading="lazy" width="1200" height="880" />
+            <span class="masonry__caption">Slow bar V60</span>
+          </button>
+          <button class="masonry__item reveal" type="button" data-full="assets/img/gallery-beans.jpg" data-caption="Biji kopi arabika hasil sangrai mingguan">
+            <img src="assets/img/gallery-beans.jpg" alt="Biji kopi arabika segar dalam karung goni" loading="lazy" width="880" height="1184" />
+            <span class="masonry__caption">Biji sangrai mingguan</span>
+          </button>
+          <button class="masonry__item reveal" type="button" data-full="assets/img/gallery-corner.jpg" data-caption="Sudut duduk favorit dekat jendela">
+            <img src="assets/img/gallery-corner.jpg" alt="Sudut duduk dengan bantal linen krem dekat jendela" loading="lazy" width="880" height="1184" />
+            <span class="masonry__caption">Sudut jendela</span>
+          </button>
+          <button class="masonry__item reveal" type="button" data-full="assets/img/gallery-shelf.jpg" data-caption="Rak cangkir dan kopi untuk dibawa pulang">
+            <img src="assets/img/gallery-shelf.jpg" alt="Rak dengan cangkir keramik krem dan kemasan kopi" loading="lazy" width="1000" height="1000" />
+            <span class="masonry__caption">Rak cangkir</span>
+          </button>
+          <button class="masonry__item reveal" type="button" data-full="assets/img/menu-flat-white.jpg" data-caption="Flat white dengan latte art">
+            <img src="assets/img/menu-flat-white.jpg" alt="Flat white dengan latte art rosetta" loading="lazy" width="1000" height="1000" />
+            <span class="masonry__caption">Flat white</span>
+          </button>
+          <button class="masonry__item reveal" type="button" data-full="assets/img/menu-croissant.jpg" data-caption="Pastry dipanggang setiap pagi">
+            <img src="assets/img/menu-croissant.jpg" alt="Croissant mentega di piring keramik" loading="lazy" width="1000" height="1000" />
+            <span class="masonry__caption">Pastry pagi</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. TESTIMONIALS ============ -->
+    <section class="section testimonials" id="testimonials" aria-labelledby="testimonialsTitle">
+      <div class="container">
+        <header class="section__head section__head--center">
+          <p class="eyebrow reveal">Cerita Tamu</p>
+          <h2 class="section__title reveal" id="testimonialsTitle">Kata mereka yang <em>sering kembali</em>.</h2>
+        </header>
+
+        <div class="testi-grid">
+          <figure class="testi reveal">
+            <blockquote>
+              <p>&ldquo;Cold brew-nya bersih dan tidak asam berlebihan. Saya mampir hampir setiap pagi sebelum kantor.&rdquo;</p>
+            </blockquote>
+            <figcaption>
+              <span class="testi__avatar" aria-hidden="true">RA</span>
+              <span><strong>Rania A.</strong><small>Pelanggan tetap sejak 2019</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="testi reveal">
+            <blockquote>
+              <p>&ldquo;Tempatnya tenang, colokan banyak, dan baristanya mau menjelaskan biji yang sedang dipakai. Cocok untuk kerja.&rdquo;</p>
+            </blockquote>
+            <figcaption>
+              <span class="testi__avatar" aria-hidden="true">BD</span>
+              <span><strong>Bagas D.</strong><small>Freelance desainer</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="testi reveal">
+            <blockquote>
+              <p>&ldquo;Saya beli biji Gayo untuk rumah. Sangrainya konsisten dan tanggal sangrainya selalu jelas di kemasan.&rdquo;</p>
+            </blockquote>
+            <figcaption>
+              <span class="testi__avatar" aria-hidden="true">SL</span>
+              <span><strong>Sarah L.</strong><small>Home brewer</small></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. VISIT / CONTACT ============ -->
+    <section class="section visit" id="visit" aria-labelledby="visitTitle">
+      <div class="container visit__grid">
+        <div class="visit__info">
+          <p class="eyebrow reveal">Kunjungi Kami</p>
+          <h2 class="section__title reveal" id="visitTitle">Mampir, atau <em>pesan meja</em>.</h2>
+          <p class="reveal">Kami buka setiap hari. Untuk rombongan lebih dari 6 orang, sebaiknya reservasi lewat formulir di samping.</p>
+
+          <dl class="visit__list reveal">
+            <div>
+              <dt>Alamat</dt>
+              <dd>Jl. Senopati No. 24, Kebayoran Baru<br />Jakarta Selatan 12190</dd>
+            </div>
+            <div>
+              <dt>Jam Buka</dt>
+              <dd>Senin &ndash; Jumat: 07.00 &ndash; 22.00<br />Sabtu &ndash; Minggu: 08.00 &ndash; 23.00</dd>
+            </div>
+            <div>
+              <dt>Kontak</dt>
+              <dd>
+                <a href="tel:+6281234567890">+62 812-3456-7890</a><br />
+                <a href="mailto:halo@kopisenja.id">halo@kopisenja.id</a>
+              </dd>
+            </div>
+          </dl>
+
+          <div class="visit__socials reveal">
+            <a href="https://instagram.com/kopisenja" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://tiktok.com/@kopisenja" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://maps.google.com/?q=Jl.+Senopati+No.+24+Jakarta" target="_blank" rel="noopener">Google Maps</a>
+          </div>
+        </div>
+
+        <form class="form reveal" id="reserveForm" novalidate>
+          <h3 class="form__title">Reservasi Meja</h3>
+          <p class="form__sub">Kami akan konfirmasi lewat WhatsApp dalam 1&times;24 jam.</p>
+
+          <div class="field">
+            <label for="name">Nama lengkap</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="Nama kamu" required aria-describedby="nameError" />
+            <small class="field__error" id="nameError"></small>
+          </div>
+
+          <div class="field">
+            <label for="phone">Nomor WhatsApp</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="08xx xxxx xxxx" required aria-describedby="phoneError" />
+            <small class="field__error" id="phoneError"></small>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="date">Tanggal</label>
+              <input type="date" id="date" name="date" required aria-describedby="dateError" />
+              <small class="field__error" id="dateError"></small>
+            </div>
+            <div class="field">
+              <label for="guests">Jumlah orang</label>
+              <select id="guests" name="guests" required aria-describedby="guestsError">
+                <option value="">Pilih</option>
+                <option>1&ndash;2 orang</option>
+                <option>3&ndash;4 orang</option>
+                <option>5&ndash;6 orang</option>
+                <option>7 orang atau lebih</option>
+              </select>
+              <small class="field__error" id="guestsError"></small>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="message">Catatan <span class="field__optional">(opsional)</span></label>
+            <textarea id="message" name="message" rows="3" placeholder="Misalnya: butuh meja dekat jendela"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--block">Kirim Permintaan</button>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 8. FOOTER ============ -->
+  <footer class="footer" id="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#home" class="brand brand--footer" aria-label="Kopi Senja, kembali ke atas">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <path d="M7 11h15v8a6 6 0 0 1-6 6h-3a6 6 0 0 1-6-6z" />
+              <path d="M22 13h2.5a3.5 3.5 0 0 1 0 7H22" />
+            </svg>
+          </span>
+          <span class="brand__text">Kopi Senja<span class="brand__sub">Coffee &amp; Roastery</span></span>
+        </a>
+        <p class="footer__desc">Menyeduh kopi Indonesia dengan sabar sejak 2016. Senopati, Jakarta Selatan.</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Navigasi footer">
+        <h2 class="footer__title">Jelajahi</h2>
+        <ul>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Galeri</a></li>
+          <li><a href="#visit">Reservasi</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__nav">
+        <h2 class="footer__title">Kontak</h2>
+        <ul>
+          <li><a href="tel:+6281234567890">+62 812-3456-7890</a></li>
+          <li><a href="mailto:halo@kopisenja.id">halo@kopisenja.id</a></li>
+          <li><a href="https://instagram.com/kopisenja" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://maps.google.com/?q=Jl.+Senopati+No.+24+Jakarta" target="_blank" rel="noopener">Petunjuk arah</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span id="year">2026</span> Kopi Senja. Semua hak dilindungi.</p>
+      <button class="to-top" id="toTop" type="button" aria-label="Kembali ke atas">Ke atas <span aria-hidden="true">↑</span></button>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeri foto" hidden>
+    <button class="lightbox__close" id="lbClose" type="button" aria-label="Tutup galeri">&times;</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" type="button" aria-label="Foto sebelumnya">&#8249;</button>
+    <figure class="lightbox__figure">
+      <img id="lbImage" alt="" />
+      <figcaption id="lbCaption"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" type="button" aria-label="Foto berikutnya">&#8250;</button>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
